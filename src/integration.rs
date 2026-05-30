@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MPL-2.0
+
 use std::fmt::Debug;
 
 use async_trait::async_trait;
